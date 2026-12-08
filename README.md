@@ -21,3 +21,6 @@ _kursiv text_
 ```html
 <a href="#">Länk</a>
 ```
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
