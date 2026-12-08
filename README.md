@@ -1,8 +1,10 @@
 # Test av git
 
-## 2
+## Använda tekniker
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
-### 3
+## Rubrik 2
+### Rubrik 3
 
 Test test
 
