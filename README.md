@@ -12,7 +12,7 @@ Test test
 
 | Variabel       | Färgkod |
 | -------------- | ------- |
-| $primary-color | #c123b4 |
+| $primary-color | `#c123b4` |
 
 **fet text**
 _kursiv text_
